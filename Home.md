@@ -1,6 +1,6 @@
 # Welcome to the Somm-Planet wiki!
 
-**[Somm Planet Live Page] (https://somm-planet.herokuapp.com/)**<br>
+**[Somm Planet Live Page](https://somm-planet.herokuapp.com/)**<br>
 **[Somm Planet Readme](https://github.com/r-maloney/somm-planet)**<br>
 
 [Somm Planet](http://about:blank) is a clone of the popular website [Lonely Planet](https://www.lonelyplanet.com/) where Somm Planet allows users to find information on wine and wine regions. More information will be provided in this wiki throughout project development.
