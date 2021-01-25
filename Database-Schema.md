@@ -3,8 +3,8 @@
 | **PK**    | **id**                          | **serial**           |
 |           | username                        | varchar(20), unique, not null  |
 |           | email                           | varchar(50), unique, not null |
-|           | firstName                       | varchar(50)          |
-|           | lastName                        | varchar(50)          |                        
+|           | firstName                       | varchar(50), not null|
+|           | lastName                        | varchar(50), not null|                        
 |           | passwordHash                    | varchar(255)         |
 |           | createdAt                       | timestampz           |
 |           | updatedAt                       | timestampz           |
@@ -12,8 +12,8 @@
 | 📋        | `Countries`                     | Data Type             |
 | --------- | ------------------------------- | --------------------  |
 | **PK**    | **id**                          | **serial**            |
-|           | name                            | varchar(50)           | 
-|           | description                     | text                  | 
+|           | name                            | varchar(50), unique, not null| 
+|           | description                     | text, not null        | 
 |           | createdAt                       | timestampz            |
 |           | updatedAt                       | timestampz            |
 
@@ -22,7 +22,7 @@
 | --------- | ------------------------------- | --------------------  |
 | **PK**    | **id**                          | **serial**            |
 |           | name                            | varchar(50), not null | 
-|           | description                     | text                  |
+|           | description                     | text , not null       |
 |           | createdAt                       | timestampz            |
 |           | updatedAt                       | timestampz            | 
 | **FK**    | countryId                       | integer, not null     |
@@ -33,10 +33,10 @@
 | **PK**    | **id**                          | **serial**            |
 | **FK**    | regionId                        | integer, not null     |
 | **FK**    | userId                          | integer, not null     |
-|           | createdAt                       | timestampz            |
-|           | updatedAt                       | timestampz            |
 |           | description                     | text, not null        |
 |           | title                           | varchar(50), not null |
+|           | createdAt                       | timestampz            |
+|           | updatedAt                       | timestampz            |
 
 | 📋        | `Lists`                         | Data Type             |
 | --------- | ------------------------------- | --------------------  |
