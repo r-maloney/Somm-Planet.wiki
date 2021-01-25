@@ -28,7 +28,7 @@
 | **FK**    | countryId                       | integer, not null     |
 
 
-| 📋        | `Stories`                       | Data Type             |
+| 📋        | `Articles`                       | Data Type             |
 | --------- | ------------------------------- | --------------------  |
 | **PK**    | **id**                          | **serial**            |
 | **FK**    | regionId                        | integer, not null     |
