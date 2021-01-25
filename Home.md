@@ -9,7 +9,7 @@ For a list of technologies, environment setup, etc. see the [readme](https://git
 
 
 ## Table of Contents
-### 1. [MVP Feature List](https://github.com/BenBolthouse/r-maloney/somm-planet/wiki/MVP-Feature-List)
+### 1. [MVP Feature List](https://github.com/r-maloney/somm-planet/wiki/MVP-Feature-List)
 List of MVP features with related user stories.
 
 ### 2. [User Stories](https://github.com/r-maloney/somm-planet/wiki/User-Stories)
