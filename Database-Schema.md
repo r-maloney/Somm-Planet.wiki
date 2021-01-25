@@ -35,7 +35,8 @@
 | **FK**    | userId                          | integer, not null     |
 |           | createdAt                       | timestampz            |
 |           | updatedAt                       | timestampz            |
-|           | description                     | text                  |
+|           | description                     | text, not null        |
+|           | title                           | varchar(50), not null |
 
 | 📋        | `Lists`                         | Data Type             |
 | --------- | ------------------------------- | --------------------  |
