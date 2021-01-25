@@ -13,7 +13,7 @@ For a list of technologies, environment setup, etc. see the [readme](https://git
 List of MVP features with related user stories.
 
 ### 2. [User Stories](https://github.com/r-maloney/somm-planet/wiki/User-Stories)
-NiceBytes interaction from the point of view of the end user.
+Somm Planet interaction from the point of view of the end user.
 
 ### 3. [Database Schema](https://github.com/r-maloney/somm-planet/wiki/Database-Schema)
 Relational database schema for the Postgres datastore.
