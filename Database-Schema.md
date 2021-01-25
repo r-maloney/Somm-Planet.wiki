@@ -9,7 +9,7 @@
 |           | createdAt                       | timestampz           |
 |           | updatedAt                       | timestampz           |
 
-| 📋        | `Regions`                       | Data Type             |
+| 📋        | `Countries`                     | Data Type             |
 | --------- | ------------------------------- | --------------------  |
 | **PK**    | **id**                          | **serial**            |
 |           | name                            | varchar(50)           | 
@@ -18,17 +18,17 @@
 |           | updatedAt                       | timestampz            |
 
 
-| 📋        | `Sub-regions`                   | Data Type             |
+| 📋        | `Regions`                       | Data Type             |
 | --------- | ------------------------------- | --------------------  |
 | **PK**    | **id**                          | **serial**            |
 |           | name                            | varchar(50), not null | 
 |           | description                     | text                  |
 |           | createdAt                       | timestampz            |
 |           | updatedAt                       | timestampz            | 
-| **FK**    | regionId                        | integer, not null     |
+| **FK**    | countryId                       | integer, not null     |
 
 
-| 📋        | `Comments`                      | Data Type             |
+| 📋        | `Stories`                       | Data Type             |
 | --------- | ------------------------------- | --------------------  |
 | **PK**    | **id**                          | **serial**            |
 | **FK**    | regionId                        | integer, not null     |
@@ -36,4 +36,21 @@
 |           | createdAt                       | timestampz            |
 |           | updatedAt                       | timestampz            |
 |           | description                     | text                  |
+
+| 📋        | `Lists`                         | Data Type             |
+| --------- | ------------------------------- | --------------------  |
+| **PK**    | **id**                          | **serial**            |
+| **FK**    | userId                          | integer, not null     |
+|           | createdAt                       | timestampz            |
+|           | updatedAt                       | timestampz            |
+
+| 📋        | `RegionLists`                   | Data Type             |
+| --------- | ------------------------------- | --------------------  |
+| **PK**    | **id**                          | **serial**            |
+| **FK**    | regionId                        | integer, not null     |
+| **FK**    | listId                          | integer, not null     |
+|           | createdAt                       | timestampz            |
+|           | updatedAt                       | timestampz            |
+
+
 
