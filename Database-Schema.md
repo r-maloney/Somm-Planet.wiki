@@ -42,10 +42,11 @@
 | --------- | ------------------------------- | --------------------  |
 | **PK**    | **id**                          | **serial**            |
 | **FK**    | userId                          | integer, not null     |
+|           | name                            | varchar(50), not null |
 |           | createdAt                       | timestampz            |
 |           | updatedAt                       | timestampz            |
 
-| 📋        | `RegionLists`                   | Data Type             |
+| 📋        | `ListRegions`                   | Data Type             |
 | --------- | ------------------------------- | --------------------  |
 | **PK**    | **id**                          | **serial**            |
 | **FK**    | regionId                        | integer, not null     |
