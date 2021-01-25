@@ -1,26 +1,26 @@
-# Register
+## Register
 As an unauthorized user, I want to be able to create an account, so that I can create stories and lists. 
 
-# Login
+## Login
 
-# Logout
+## Logout
 
-# Demo User
+## Demo User
 
-# View All Countries
+## View All Countries
 
-# View All Regions
+## View All Regions
 
-# View All Stories
+## View All Stories
 
-# Create a Story
+## Create a Story
 
-# Update a Story
+## Update a Story
 
-# Delete a Story
+## Delete a Story
 
-# Create a List
+## Create a List
 
-# Add to a List
+## Add to a List
 
-# Delete a List
+## Delete a List
