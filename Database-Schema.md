@@ -5,7 +5,7 @@
 | **id**                          | **serial**           | **PK**, not null  
 | username                        | varchar(20)          | unique, not null     |
 | email                           | varchar(50)          | unique, not null     |                       
-| passwordHash                    | varchar(255)         | not null             |
+| hasedPassword                   | varchar(60)          | not null             |
 | createdAt                       | timestampz           | not null             |
 | updatedAt                       | timestampz           | not null             |
 
