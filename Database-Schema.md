@@ -45,7 +45,7 @@
 
 | `Articles`                      | Data Type             | Details              |
 | ------------------------------- | --------------------  | -------------------- |  
-| **id**                          | **serial**            | **PK**,not null      | 
+| **id**                          | **serial**            | **PK**, not null      | 
 | regionId                        | integer               | **FK**, not null     |  
 | userId                          | integer               | **FK**, not null     |  
 | description                     | text                  | not null             |
@@ -57,8 +57,8 @@
 
 | `Lists`                         | Data Type             | Details              |
 | ------------------------------- | --------------------  |--------------------  |  
-| **id**                          | **serial**            | **PK** not null      |
-| userId                          | integer               | **FK** not null      |
+| **id**                          | **serial**            | **PK**, not null     |
+| userId                          | integer               | **FK**, not null     |
 | name                            | varchar(50)           | not null             |
 | createdAt                       | timestampz            | not null             |
 | updatedAt                       | timestampz            | not null             |
