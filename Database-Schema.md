@@ -1,58 +1,75 @@
-| 📋        | `Users`                         | Data Type            |
-| --------- | ------------------------------- | -------------------- |
-| **PK**    | **id**                          | **serial**           |
-|           | username                        | varchar(20), unique, not null  |
-|           | email                           | varchar(50), unique, not null |
-|           | firstName                       | varchar(50), not null|
-|           | lastName                        | varchar(50), not null|                        
-|           | passwordHash                    | varchar(255)         |
-|           | createdAt                       | timestampz           |
-|           | updatedAt                       | timestampz           |
+| `Users`                         | Data Type            | Details             |
+| ------------------------------- | -------------------- |-------------------- |
+| **id**                          | **serial**           | **PK**, not null  
+| username                        | varchar(20)          | unique, not null     |
+| email                           | varchar(50)          | unique, not null     |                       
+| passwordHash                    | varchar(255)         | not null             |
+| createdAt                       | timestampz           | not null             |
+| updatedAt                       | timestampz           | not null             |
 
-| 📋        | `Countries`                     | Data Type             |
-| --------- | ------------------------------- | --------------------  |
-| **PK**    | **id**                          | **serial**            |
-|           | name                            | varchar(50), unique, not null| 
-|           | description                     | text, not null        | 
-|           | createdAt                       | timestampz            |
-|           | updatedAt                       | timestampz            |
+| `Countries`                     | Data Type            | Details              |
+| ------------------------------- | -------------------- | -------------------- |
+| **id**                          | **serial**           | **PK**, not null     |  
+| name                            | varchar(50)          | unique, not null     | 
+| description                     | text                 | not null             |
+| createdAt                       | timestampz           | not null             |
+| updatedAt                       | timestampz           | not null             |
 
 
-| 📋        | `Regions`                       | Data Type             |
-| --------- | ------------------------------- | --------------------  |
-| **PK**    | **id**                          | **serial**            |
-|           | name                            | varchar(50), not null | 
-|           | description                     | text , not null       |
-|           | createdAt                       | timestampz            |
-|           | updatedAt                       | timestampz            | 
-| **FK**    | countryId                       | integer, not null     |
+| `Regions`                       | Data Type            | Details              |
+| ------------------------------- | -------------------- | -------------------- |
+| **id**                          | serial               | **PK** not null      |
+| name                            | varchar(50)          | not null             |
+| description                     | text                 | not null             |
+| imgUrl                          | string               |                      |
+| createdAt                       | timestampz           | not null             |
+| updatedAt                       | timestampz           | not null             |
+| countryId                       | integer              | **FK**, not null     |
 
 
-| 📋        | `Articles`                       | Data Type             |
-| --------- | ------------------------------- | --------------------  |
-| **PK**    | **id**                          | **serial**            |
-| **FK**    | regionId                        | integer, not null     |
-| **FK**    | userId                          | integer, not null     |
-|           | description                     | text, not null        |
-|           | title                           | varchar(50), not null |
-|           | createdAt                       | timestampz            |
-|           | updatedAt                       | timestampz            |
+| `Wines`                         | Data Type             | Details              |
+| ------------------------------- | --------------------  | -------------------- |                     
+| **id**                          | **serial**            | **PK**               |
+| regionId                        | integer               | **FK** not null      |
+| name                            | varchar(50)           | not null             |
+| winery                          | varchar(50)           | not null             |
+| type                            | varchar(50)           | not null             |
+| varietal                        | varchar(20)           | not null             |
+| vintage                         | varchar(20)           | not null             |
+| description                     | text                  |                      |
+| imgUrl                          | string                |                      |
+| createdAt                       | timestampz            | not null             |
+| updatedAt                       | timestampz            | not null             |
 
-| 📋        | `Lists`                         | Data Type             |
-| --------- | ------------------------------- | --------------------  |
-| **PK**    | **id**                          | **serial**            |
-| **FK**    | userId                          | integer, not null     |
-|           | name                            | varchar(50), not null |
-|           | createdAt                       | timestampz            |
-|           | updatedAt                       | timestampz            |
 
-| 📋        | `ListRegions`                   | Data Type             |
-| --------- | ------------------------------- | --------------------  |
-| **PK**    | **id**                          | **serial**            |
-| **FK**    | regionId                        | integer, not null     |
-| **FK**    | listId                          | integer, not null     |
-|           | createdAt                       | timestampz            |
-|           | updatedAt                       | timestampz            |
+
+| `Articles`                      | Data Type             | Details              |
+| ------------------------------- | --------------------  | -------------------- |  
+| **id**                          | **serial**            | **PK** not null      | 
+| regionId                        | integer               | **FK** not null      |  
+| userId                          | integer               | **FK** not null      |  
+| description                     | text                  | not null             |
+| imgUrl                          | string                |                      |
+| title                           | varchar(50)           | not null             |
+| createdAt                       | timestampz            | not null             |
+| updatedAt                       | timestampz            | not null             |
+
+| `Lists`                         | Data Type             | Details              |
+| ------------------------------- | --------------------  |--------------------  |  
+| **id**                          | **serial**            | **PK** not null      |
+| userId                          | integer               | **FK** not null      |
+| name                            | varchar(50)           | not null             |
+| createdAt                       | timestampz            | not null             |
+| updatedAt                       | timestampz            | not null             |
+
+
+| `WineLists` (Join)              | Data Type             | Details              |
+| ------------------------------- | --------------------  |--------------------  |
+| **id**                          | **serial**            | **PK** not null      |
+| wineId                          | integer               | **FK** not null      |
+| listId                          | integer               | **FK** not null      |
+| createdAt                       | timestampz            | not null             |
+| updatedAt                       | timestampz            | not null             |
 
 
 
