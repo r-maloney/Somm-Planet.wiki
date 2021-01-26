@@ -18,7 +18,7 @@
 
 | `Regions`                       | Data Type            | Details              |
 | ------------------------------- | -------------------- | -------------------- |
-| **id**                          | serial               | **PK** not null      |
+| **id**                          | serial               | **PK**, not null     |
 | name                            | varchar(50)          | not null             |
 | description                     | text                 | not null             |
 | imgUrl                          | string               |                      |
@@ -30,7 +30,7 @@
 | `Wines`                         | Data Type             | Details              |
 | ------------------------------- | --------------------  | -------------------- |                     
 | **id**                          | **serial**            | **PK**               |
-| regionId                        | integer               | **FK** not null      |
+| regionId                        | integer               | **FK**, not null     |
 | name                            | varchar(50)           | not null             |
 | winery                          | varchar(50)           | not null             |
 | type                            | varchar(50)           | not null             |
@@ -45,14 +45,15 @@
 
 | `Articles`                      | Data Type             | Details              |
 | ------------------------------- | --------------------  | -------------------- |  
-| **id**                          | **serial**            | **PK** not null      | 
-| regionId                        | integer               | **FK** not null      |  
-| userId                          | integer               | **FK** not null      |  
+| **id**                          | **serial**            | **PK**,not null      | 
+| regionId                        | integer               | **FK**, not null     |  
+| userId                          | integer               | **FK**, not null     |  
 | description                     | text                  | not null             |
 | imgUrl                          | string                |                      |
 | title                           | varchar(50)           | not null             |
 | createdAt                       | timestampz            | not null             |
 | updatedAt                       | timestampz            | not null             |
+
 
 | `Lists`                         | Data Type             | Details              |
 | ------------------------------- | --------------------  |--------------------  |  
@@ -65,9 +66,9 @@
 
 | `WineLists` (Join)              | Data Type             | Details              |
 | ------------------------------- | --------------------  |--------------------  |
-| **id**                          | **serial**            | **PK** not null      |
-| wineId                          | integer               | **FK** not null      |
-| listId                          | integer               | **FK** not null      |
+| **id**                          | **serial**            | **PK**, not null     |
+| wineId                          | integer               | **FK**, not null     |
+| listId                          | integer               | **FK**, not null     |
 | createdAt                       | timestampz            | not null             |
 | updatedAt                       | timestampz            | not null             |
 
