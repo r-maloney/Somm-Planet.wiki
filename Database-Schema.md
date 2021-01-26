@@ -3,8 +3,8 @@
 | `Users`                         | Data Type            | Details             |
 | ------------------------------- | -------------------- |-------------------- |
 | **id**                          | **serial**           | **PK**, not null  
-| username                        | varchar(20)          | unique, not null     |
-| email                           | varchar(50)          | unique, not null     |                       
+| username                        | varchar(30)          | unique, not null     |
+| email                           | varchar(256)         | unique, not null     |                       
 | hashedPassword                  | varchar(60)          | not null             |
 | createdAt                       | timestampz           | not null             |
 | updatedAt                       | timestampz           | not null             |
@@ -13,7 +13,7 @@
 | ------------------------------- | -------------------- | -------------------- |
 | **id**                          | **serial**           | **PK**, not null     |  
 | name                            | varchar(50)          | unique, not null     | 
-| description                     | text                 | not null             |
+| description                     | text                 |                      |
 | createdAt                       | timestampz           | not null             |
 | updatedAt                       | timestampz           | not null             |
 
@@ -34,9 +34,9 @@
 | **id**                          | **serial**            | **PK**               |
 | regionId                        | integer               | **FK**, not null     |
 | name                            | varchar(50)           | not null             |
-| winery                          | varchar(50)           | not null             |
-| type                            | varchar(50)           | not null             |
-| varietal                        | varchar(20)           | not null             |
+| winery                          | varchar(100)          | not null             |
+| type                            | varchar(20)           | not null             |
+| varietal                        | varchar(100)          | not null             |
 | vintage                         | varchar(20)           | not null             |
 | description                     | text                  |                      |
 | imgUrl                          | string                |                      |
@@ -52,7 +52,7 @@
 | userId                          | integer               | **FK**, not null     |  
 | description                     | text                  | not null             |
 | imgUrl                          | string                |                      |
-| title                           | varchar(50)           | not null             |
+| title                           | varchar(100)           | not null             |
 | createdAt                       | timestampz            | not null             |
 | updatedAt                       | timestampz            | not null             |
 
