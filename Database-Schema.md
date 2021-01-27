@@ -50,7 +50,7 @@
 | **id**                          | **serial**            | **PK**, not null      | 
 | regionId                        | integer               | **FK**, not null     |  
 | userId                          | integer               | **FK**, not null     |  
-| description                     | text                  | not null             |
+| body.                           | text                  | not null             |
 | imgUrl                          | string                |                      |
 | title                           | varchar(100)           | not null             |
 | createdAt                       | timestampz            | not null             |
