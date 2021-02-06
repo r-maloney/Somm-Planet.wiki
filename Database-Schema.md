@@ -1,4 +1,4 @@
-![](https://github.com/r-maloney/mypics/blob/main/somm-planet-quickdbd.png)
+![](https://github.com/r-maloney/mypics/blob/main/somm-planet-quickDB.png)
 
 | `Users`                         | Data Type            | Details             |
 | ------------------------------- | -------------------- |-------------------- |
